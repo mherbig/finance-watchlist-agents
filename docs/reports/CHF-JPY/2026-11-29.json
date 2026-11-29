@@ -1,0 +1,67 @@
+{
+  "symbol": "CHF/JPY",
+  "display": "CHF/JPY",
+  "asset_class": "forex",
+  "track": "technical",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T03:23:23.508017+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 190.83368,
+    "change_pct": -0.0043753465,
+    "currency": null
+  },
+  "technical": {
+    "last_close": 190.83368,
+    "change_pct": -0.004375346458014089,
+    "sma20": 190.2702,
+    "sma50": 191.014,
+    "sma200": 195.7797,
+    "rsi14": 54.76,
+    "macd": {
+      "macd": -0.1554,
+      "signal": -0.3351,
+      "hist": 0.1797
+    },
+    "atr14": 0.934,
+    "high_52w": 204.14273,
+    "low_52w": 188.03458,
+    "pct_from_high": -6.52,
+    "pct_from_low": 1.49,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 192.4725
+      },
+      {
+        "type": "support",
+        "price": 188.7308
+      }
+    ],
+    "weekly": {
+      "trend": "up",
+      "weeks": 36,
+      "last_close": 190.83368
+    },
+    "volume_ratio": null
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 55",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Kurs 200.49 klebt eingekeilt zwischen den eng verdichteten SMA20/50/200 (200.58/200.57/201.04) mittig zwischen Support 199.39 und Widerstand 201.40; Trend side, Bias neutral. RSI 61 leicht bullisch, doch der unter sein Signal gekippte MACD (Hist -0.0227) und der seit 38 Wochen intakte Wochentrend down widersprechen einem Long, waehrend ohne Supportbruch und ohne Volumenbestaetigung (volume_ratio null) kein Short traegt. Bei klar negativer Forex-Bilanz (avg_R -0.25) rechtfertigt diese Kompression keine neue Position.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

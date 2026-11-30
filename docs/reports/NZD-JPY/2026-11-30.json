@@ -1,0 +1,67 @@
+{
+  "symbol": "NZD/JPY",
+  "display": "NZD/JPY",
+  "asset_class": "forex",
+  "track": "technical",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T03:51:27.036341+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 87.05581,
+    "change_pct": -0.1963839,
+    "currency": null
+  },
+  "technical": {
+    "last_close": 87.05581,
+    "change_pct": -0.1963838994551146,
+    "sma20": 87.5125,
+    "sma50": 88.414,
+    "sma200": 91.4588,
+    "rsi14": 38.93,
+    "macd": {
+      "macd": -0.3984,
+      "signal": -0.4349,
+      "hist": 0.0365
+    },
+    "atr14": 0.6247,
+    "high_52w": 95.37972,
+    "low_52w": 86.56714,
+    "pct_from_high": -8.73,
+    "pct_from_low": 0.56,
+    "trend": "down",
+    "bias": "bearish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 88.9663
+      },
+      {
+        "type": "support",
+        "price": 86.5671
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 37,
+      "last_close": 87.05581
+    },
+    "volume_ratio": null
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 39",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Der Wochentrend ist seit 38 Wochen intakt und der Kurs steht ueber SMA20/50/200, doch mit RSI 76,8 ist das Paar stark ueberkauft, klebt direkt unter dem Widerstand 95,11 (nur -0,45% unter dem 52-Wochen-Hoch) bei neutralem Bias, drehendem MACD-Histogramm und fehlender Volumenbestaetigung. Das Makro-Bild ist klar risk-off (NQ100, S&P500, EUR/USD und XAU schwach), was die risikosensitive NZD belastet, und die negative Forex-Bilanz (avg_R -0,25) mahnt zur Zurueckhaltung. Ein Long an dieser Kante hat ein schlechtes Chance-Risiko-Verhaeltnis, ein Short liefe gegen den starken Wochentrend, daher FLAT bis ein Tagesschluss ueber 95,11 oder ein Ruecksetzer Richtung SMA20 ein sauberes Setup schafft.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

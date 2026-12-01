@@ -1,0 +1,67 @@
+{
+  "symbol": "BAYN",
+  "display": "BAYER",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T11:16:16.387534+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 54.24,
+    "change_pct": 3.1571,
+    "currency": "EUR"
+  },
+  "technical": {
+    "last_close": 54.2400016784668,
+    "change_pct": 3.1570935519284893,
+    "sma20": 54.745,
+    "sma50": 49.6014,
+    "sma200": 44.5598,
+    "rsi14": 38.71,
+    "macd": {
+      "macd": 0.8161,
+      "signal": 1.3261,
+      "hist": -0.51
+    },
+    "atr14": 1.7343,
+    "high_52w": 57.08000183105469,
+    "low_52w": 33.30500030517578,
+    "pct_from_high": -4.98,
+    "pct_from_low": 62.86,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 57.08
+      },
+      {
+        "type": "support",
+        "price": 50.68
+      }
+    ],
+    "weekly": {
+      "trend": "up",
+      "weeks": 53,
+      "last_close": 54.2400016784668
+    },
+    "volume_ratio": 0.21
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 39",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Widerspruechliches Bild: Uebergeordneter Aufwaertstrend intakt (Kurs 46,06 ueber SMA50 42,22 und SMA200 38,19, Wochentrend aufwaerts), doch kurzfristig dominiert Schwaeche - Kurs unter SMA20 48,99, MACD-Histogramm negativ (-0,84), Trend seitwaerts, Bias neutral. Der RSI von 22,7 ist extrem ueberverkauft, aber die Abgabe laeuft auf duennem Volumen (Ratio 0,45) und der Kurs klebt exakt auf der Unterstuetzung 46,03: ohne Stabilisierung waere ein Long ein Fallmesser-Griff, ein Short gegen den Wochentrend unbegruendet. Bei risikoaversem Makro (NQ100 abwaerts, S&P Wochentrend abwaerts, GER40 schwach) ist FLAT die disziplinierte Wahl.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

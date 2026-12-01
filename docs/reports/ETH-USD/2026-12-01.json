@@ -1,0 +1,67 @@
+{
+  "symbol": "ETH/USD",
+  "display": "ETH/USD",
+  "asset_class": "crypto",
+  "track": "technical",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T11:16:16.387534+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 1714.48,
+    "change_pct": 2.94148,
+    "currency": null
+  },
+  "technical": {
+    "last_close": 1714.48,
+    "change_pct": 2.941476682537872,
+    "sma20": 1744.33,
+    "sma50": 2087.7478,
+    "sma200": 2096.188,
+    "rsi14": 38.31,
+    "macd": {
+      "macd": -124.975,
+      "signal": -142.9586,
+      "hist": 17.9836
+    },
+    "atr14": 97.2521,
+    "high_52w": 2776.19,
+    "low_52w": 1567.5,
+    "pct_from_high": -38.24,
+    "pct_from_low": 9.38,
+    "trend": "down",
+    "bias": "bearish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 2019.74
+      },
+      {
+        "type": "support",
+        "price": 1623.09
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 37,
+      "last_close": 1714.48
+    },
+    "volume_ratio": null
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 38",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Tagestrend up mit Kurs (1915) ueber SMA20/50, RSI 62 und leicht positivem MACD-Hist (+1,35), Momentum hat sich zum Vortag verbessert. Doch der Kurs notiert ~43% unter dem 52W-Hoch und klar unter der SMA200 (2141), der Wochentrend laeuft seitwaerts und der Kurs steht ohne Volumenbestaetigung (volume_ratio null) direkt am Widerstand 1934. Bei weichem Makrobild (Risk-Assets schwach, BTC/USD mit negativem Wochentrend) und klar negativer Krypto-Klasse im Track Record (avg_R -0,45) fehlt die Kante gegen den seitwaerts laufenden Wochentrend, daher kein Einstieg.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

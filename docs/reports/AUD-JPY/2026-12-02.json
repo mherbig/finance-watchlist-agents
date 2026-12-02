@@ -1,0 +1,67 @@
+{
+  "symbol": "AUD/JPY",
+  "display": "AUD/JPY",
+  "asset_class": "forex",
+  "track": "technical",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T17:55:35.191283+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 106.80796,
+    "change_pct": 0.14381005,
+    "currency": null
+  },
+  "technical": {
+    "last_close": 106.80796,
+    "change_pct": 0.14381004547577658,
+    "sma20": 106.3607,
+    "sma50": 108.6363,
+    "sma200": 111.4832,
+    "rsi14": 48.73,
+    "macd": {
+      "macd": -0.727,
+      "signal": -0.9536,
+      "hist": 0.2266
+    },
+    "atr14": 0.9307,
+    "high_52w": 114.83705,
+    "low_52w": 104.90806,
+    "pct_from_high": -6.99,
+    "pct_from_low": 1.81,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 108.2527
+      },
+      {
+        "type": "support",
+        "price": 104.9081
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 37,
+      "last_close": 106.80796
+    },
+    "volume_ratio": null
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 49",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Tages- und Wochentrend sind zwar 'up' (38 Wochen), doch RSI14 von 84.66 ist extrem ueberkauft, der Kurs 114.47 klebt exakt am Widerstand 114.47 und liegt nur -0.32% unter dem 52W-Hoch - ein Long an dieser ausgereizten Kante ohne Volumenbestaetigung (volume_ratio fehlt) hat ein schlechtes Chance-Risiko-Profil. Das Makro-Bild ist risk-off (NQ100/S&P/XAU/EUR/USD schwach), was den JPY als Safe Haven stuetzt und das risk-on-Paar AUD/JPY bremst; ein Short gegen den intakten Aufwaertstrend ist nicht begruendbar. Bei klar negativer Forex-Bilanz (avg_R -0.25) und Ueberzeugung < 3 daher FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

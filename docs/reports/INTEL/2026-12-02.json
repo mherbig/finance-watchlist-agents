@@ -1,0 +1,67 @@
+{
+  "symbol": "INTC",
+  "display": "INTEL",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T17:55:35.191283+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 60.88,
+    "change_pct": -2.6543,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 60.97,
+    "change_pct": -2.5103933482571157,
+    "sma20": 57.4505,
+    "sma50": 83.2366,
+    "sma200": 87.9206,
+    "rsi14": 47.91,
+    "macd": {
+      "macd": -5.878,
+      "signal": -8.1017,
+      "hist": 2.2237
+    },
+    "atr14": 4.4536,
+    "high_52w": 140.94,
+    "low_52w": 36.049999,
+    "pct_from_high": -56.74,
+    "pct_from_low": 69.13,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 62.54
+      },
+      {
+        "type": "support",
+        "price": 51.28
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 53,
+      "last_close": 60.97
+    },
+    "volume_ratio": 0.01
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 48",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Die Struktur ist klar bearisch: Wochentrend seit 52 Wochen abwaerts, Kurs weit unter SMA20/50 (110,8/115,3), MACD negativ mit expandierendem Histogramm (-1,76) und heute -7,9% auf 1,68-fachem Volumen. Gegen einen frischen Short spricht jedoch das stark ueberverkaufte RSI14 (26,87) und der Schlusskurs exakt am Support (92,32), was ein schlechtes Chance-Risiko fuer einen Nachverkauf ergibt; fuer einen Long fehlt jedes bullische Signal. Bei diesem Widerspruch und schwachem Aktien-Makro (NQ100 down, S&P weekly down) bleibt das Urteil FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

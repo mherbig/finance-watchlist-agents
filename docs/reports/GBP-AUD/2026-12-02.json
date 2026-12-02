@@ -1,0 +1,67 @@
+{
+  "symbol": "GBP/AUD",
+  "display": "GBP/AUD",
+  "asset_class": "forex",
+  "track": "technical",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T17:55:35.191283+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 1.95926,
+    "change_pct": -0.20272611,
+    "currency": null
+  },
+  "technical": {
+    "last_close": 1.95926,
+    "change_pct": -0.2027261058250695,
+    "sma20": 1.9663,
+    "sma50": 1.9364,
+    "sma200": 1.909,
+    "rsi14": 51.01,
+    "macd": {
+      "macd": 0.0088,
+      "signal": 0.0119,
+      "hist": -0.0031
+    },
+    "atr14": 0.0123,
+    "high_52w": 1.98018,
+    "low_52w": 1.85611,
+    "pct_from_high": -1.06,
+    "pct_from_low": 5.56,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 1.9802
+      },
+      {
+        "type": "support",
+        "price": 1.9491
+      }
+    ],
+    "weekly": {
+      "trend": "up",
+      "weeks": 37,
+      "last_close": 1.95926
+    },
+    "volume_ratio": null
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 51",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Widerspruechliches Bild: Tages- und Wochentrend seitwaerts, Bias neutral, Kurs 1.90588 klebt auf der Unterstuetzung 1.9059 und notiert unter SMA20 (1.9209), SMA50/200 (1.9131), MACD-Histogramm negativ (-0.003). Der RSI von 28.7 ist zwar ueberverkauft, doch ohne Stabilisierung oder Volumenbestaetigung (volume_ratio nicht verfuegbar) ist ein Long nicht stimmig, waehrend das bearische Momentum allein keinen Short traegt. Risk-off-Makro ohne symbolspezifischen Treiber und negative Forex-Bilanz im Track Record (avg_R -0.25) gebieten Zurueckhaltung, daher FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

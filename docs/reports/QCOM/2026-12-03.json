@@ -1,0 +1,67 @@
+{
+  "symbol": "QCOM",
+  "display": "QCOM",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T21:55:03.666687+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 169.0099945,
+    "change_pct": 1.44657,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 169.0099945,
+    "change_pct": 1.4465692409022108,
+    "sma20": 167.7785,
+    "sma50": 174.2366,
+    "sma200": 171.7159,
+    "rsi14": 44.71,
+    "macd": {
+      "macd": -1.1502,
+      "signal": -1.932,
+      "hist": 0.7818
+    },
+    "atr14": 9.3279,
+    "high_52w": 251.020004,
+    "low_52w": 124.07,
+    "pct_from_high": -32.67,
+    "pct_from_low": 36.22,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 179.27
+      },
+      {
+        "type": "support",
+        "price": 149.94
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 53,
+      "last_close": 169.0099945
+    },
+    "volume_ratio": 0.42
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 45",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Tages- und Wochentrend abwaerts, Kurs 166,97 unter SMA20 (179,87) und SMA50 (203,03), MACD negativ - klar gegen Long. Fuer einen Short fehlt der Edge: RSI 29,99 tief ueberverkauft, Kurs sitzt exakt auf Support 166,97 direkt am SMA200 (169,14), Volumen mit 0,61 unterdurchschnittlich - ein Bruch waere unglaubwuerdig. Widerspruechliches Bild plus schwacher Track Record (Konviktion 3 avg_R -0,17) - kein Einstieg.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

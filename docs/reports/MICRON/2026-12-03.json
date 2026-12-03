@@ -1,0 +1,67 @@
+{
+  "symbol": "MU",
+  "display": "MICRON",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T21:55:03.666687+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 761.25,
+    "change_pct": 5.80117,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 761.25,
+    "change_pct": 5.801168770396959,
+    "sma20": 705.1425,
+    "sma50": 862.3642,
+    "sma200": 783.9445,
+    "rsi14": 46.94,
+    "macd": {
+      "macd": -41.4364,
+      "signal": -57.0103,
+      "hist": 15.5739
+    },
+    "atr14": 67.0414,
+    "high_52w": 1213.56006,
+    "low_52w": 225.52,
+    "pct_from_high": -37.27,
+    "pct_from_low": 237.55,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 811.3
+      },
+      {
+        "type": "support",
+        "price": 594.51
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 53,
+      "last_close": 761.25
+    },
+    "volume_ratio": 1.89
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 47",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Der -7,0%-Tag drueckte MU (920,95) unter SMA20 (975,8) und SMA50 (955,4), und das negative MACD-Histogramm (-6,38) samt schwachem Tech-Makro (NQ100 down) deutet bearisch. Dem stehen jedoch der als 'side' klassifizierte Tages- und Wochentrend, ein neutrales RSI (44), unterdurchschnittliches Volumen (0,83) sowie die nahe Unterstuetzung bei 848,95 gegenueber, sodass ein Short direkt in die Schlusskerze eines Kapitulationstages hohes Rueckpraller-Risiko traegt. Angesichts dieses Widerspruchs und der negativen Bilanz auf Konviktionsstufe 3 bleibt die disziplinierte Wahl FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

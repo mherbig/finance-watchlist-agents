@@ -1,0 +1,67 @@
+{
+  "symbol": "AUD/NZD",
+  "display": "AUD/NZD",
+  "asset_class": "forex",
+  "track": "technical",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T21:55:03.666687+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 1.22869,
+    "change_pct": -0.017902043,
+    "currency": null
+  },
+  "technical": {
+    "last_close": 1.22868,
+    "change_pct": -0.01871577251384987,
+    "sma20": 1.2181,
+    "sma50": 1.2292,
+    "sma200": 1.2201,
+    "rsi14": 73.89,
+    "macd": {
+      "macd": -0.0013,
+      "signal": -0.0038,
+      "hist": 0.0025
+    },
+    "atr14": 0.0072,
+    "high_52w": 1.2539,
+    "low_52w": 1.19233,
+    "pct_from_high": -2.01,
+    "pct_from_low": 3.05,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 1.2289
+      },
+      {
+        "type": "support",
+        "price": 1.2077
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 36,
+      "last_close": 1.22868
+    },
+    "volume_ratio": null
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 74",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Tagesbild seitwaerts und neutral (RSI 55, bias neutral, Kurs zwischen SMA20 1.2029 und SMA50 1.2111), waehrend der Wochentrend seit 38 Wochen intakt abwaerts zeigt - ein Long liefe gegen das uebergeordnete Bild. Fuer einen frischen Short fehlt das Timing: MACD-Histogramm dreht leicht positiv (+0.0012) und der Support 1.195 ist nur ~0.9% entfernt. Ohne Volumenbestaetigung (volume_ratio null) und bei negativ kalibrierter Forex-Bilanz (avg_R -0.25) ist FLAT die disziplinierte Wahl.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "symbol": "EUR/JPY",
+  "display": "EUR/JPY",
+  "asset_class": "forex",
+  "track": "technical",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T11:23:48.775849+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 173.87416,
+    "change_pct": -0.0021336815,
+    "currency": null
+  },
+  "technical": {
+    "last_close": 173.87416,
+    "change_pct": -0.002133681531762676,
+    "sma20": 174.5081,
+    "sma50": 175.8074,
+    "sma200": 181.2951,
+    "rsi14": 49.92,
+    "macd": {
+      "macd": -0.55,
+      "signal": -0.5737,
+      "hist": 0.0237
+    },
+    "atr14": 0.9375,
+    "high_52w": 187.58855,
+    "low_52w": 173.31926,
+    "pct_from_high": -7.31,
+    "pct_from_low": 0.32,
+    "trend": "down",
+    "bias": "bearish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 175.9102
+      },
+      {
+        "type": "support",
+        "price": 173.3193
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 36,
+      "last_close": 173.87416
+    },
+    "volume_ratio": null
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 50",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Wochentrend seit 38 Wochen up und Kurs ueber allen SMAs, doch RSI14 bleibt mit 71.6 ueberkauft, der Preis klebt am Widerstand 186.448 und nur 0.77% unter dem 52W-Hoch - ein Market-Einstieg zum Schlusskurs in diese Ueberhitzung ist Chasing mit schlechtem Chance-Risiko, zumal EUR makro schwach ist (EUR/USD Trend und Wochentrend down) und das Umfeld risk-off. Gegen den intakten Wochentrend kein SHORT, und die negative Forex-Bilanz (avg_R -0.25) wie auch die Konviktion-3-Bilanz (avg_R -0.17) mahnen zur Zurueckhaltung: FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

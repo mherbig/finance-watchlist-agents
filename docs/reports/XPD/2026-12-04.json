@@ -1,0 +1,67 @@
+{
+  "symbol": "XPD/USD",
+  "display": "XPD",
+  "asset_class": "metal",
+  "track": "technical",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T11:23:48.775849+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 929.5,
+    "change_pct": -1.3898,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 929.5,
+    "change_pct": -1.3897704143047866,
+    "sma20": 942.58,
+    "sma50": 1034.728,
+    "sma200": 1311.2025,
+    "rsi14": 39.29,
+    "macd": {
+      "macd": -37.4222,
+      "signal": -47.1237,
+      "hist": 9.7015
+    },
+    "atr14": 32.3071,
+    "high_52w": 2169.89990234375,
+    "low_52w": 831.0999755859375,
+    "pct_from_high": -57.16,
+    "pct_from_low": 11.84,
+    "trend": "down",
+    "bias": "bearish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 1043.7
+      },
+      {
+        "type": "support",
+        "price": 831.1
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 52,
+      "last_close": 929.5
+    },
+    "volume_ratio": 11.35
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 39",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "XPD/USD notiert bei 1253 direkt an der SMA20, aber unter SMA50/200 mit Tagestrend seitwaerts, neutralem Bias und RSI 49 - fuer einen Long fehlt bei klar abwaertsgerichtetem Wochentrend und schwachem Metall-Makro (XAU Tages- und Wochentrend down) die Grundlage. Fuer einen frischen Short spricht wenig: das MACD-Histogramm dreht positiv (+5,8, nachlassende Abwaertsdynamik) und der Kurs sitzt naeher an der Unterstuetzung 1200 als an der Resistance 1302,9 - ein schlechter Verkaufseinstieg. Zusammen mit dem leicht negativen Metall-Track-Record und der widerspruechlichen Lage ist FLAT die disziplinierte Wahl.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

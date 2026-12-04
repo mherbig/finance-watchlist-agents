@@ -3,8 +3,8 @@
     "GER40": {
       "trend": "up",
       "weekly_trend": "up",
-      "change_pct": 0.04,
-      "rsi14": 39.26
+      "change_pct": 0.23,
+      "rsi14": 41.5
     },
     "NQ100": {
       "trend": "side",
@@ -21,25 +21,25 @@
     "EUR/USD": {
       "trend": "down",
       "weekly_trend": "down",
-      "change_pct": -0.03,
-      "rsi14": 26.68
+      "change_pct": -0.25,
+      "rsi14": 24.86
     },
     "BTC/USD": {
       "trend": "down",
       "weekly_trend": "down",
-      "change_pct": -8.58,
-      "rsi14": 24.15
+      "change_pct": -2.93,
+      "rsi14": 24.88
     },
     "XAU": {
-      "trend": "side",
+      "trend": "down",
       "weekly_trend": "down",
-      "change_pct": -0.77,
-      "rsi14": 69.51
+      "change_pct": -2.97,
+      "rsi14": 60.32
     }
   },
   "vol_regime": {
     "symbols": 80,
-    "median_atr_pct": 2.198
+    "median_atr_pct": 2.245
   },
-  "generated_at": "2026-12-03T21:55:03.818865+00:00"
+  "generated_at": "2026-12-04T11:23:49.050881+00:00"
 }

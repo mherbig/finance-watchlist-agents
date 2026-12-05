@@ -1,0 +1,67 @@
+{
+  "symbol": "BTC/USD",
+  "display": "BTC/USD",
+  "asset_class": "crypto",
+  "track": "technical",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T03:58:41.785537+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 44321.38,
+    "change_pct": -2.59037,
+    "currency": null
+  },
+  "technical": {
+    "last_close": 44321.38,
+    "change_pct": -2.590373626373632,
+    "sma20": 58884.478,
+    "sma50": 69951.6894,
+    "sma200": 70925.2044,
+    "rsi14": 12.05,
+    "macd": {
+      "macd": -5552.9027,
+      "signal": -4514.506,
+      "hist": -1038.3968
+    },
+    "atr14": 3737.8371,
+    "high_52w": 86620.0,
+    "low_52w": 44321.38,
+    "pct_from_high": -48.83,
+    "pct_from_low": 0.0,
+    "trend": "down",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 64947.35
+      },
+      {
+        "type": "support",
+        "price": 44321.38
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 36,
+      "last_close": 44321.38
+    },
+    "volume_ratio": null
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 12",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Der Tagestrend ist zwar aufwaerts (Preis ueber SMA20/50, MACD-Histogramm leicht positiv, RSI 54 neutral), doch dem steht ein seit 36 Wochen abwaertsgerichteter Wochentrend gegenueber, wobei der Kurs rund 33% unter dem 52W-Hoch und klar unter der SMA200 (72170) notiert. Der Anstieg erfolgt ohne Volumenbestaetigung (volume_ratio null) und in einem risk-off Makro-Umfeld (NQ100 abwaerts, Gold und EUR/USD schwach). Da die Krypto-Klasse im Track Record deutlich negativ laeuft (avg_R -0,45), ueberwiegt der Widerspruch und die Position bleibt flach.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

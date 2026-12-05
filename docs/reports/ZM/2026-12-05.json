@@ -1,0 +1,67 @@
+{
+  "symbol": "ZM",
+  "display": "ZM",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T03:58:41.785537+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 90.15,
+    "change_pct": -0.83599396,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 90.15,
+    "change_pct": -0.8359916400835893,
+    "sma20": 90.772,
+    "sma50": 93.1265,
+    "sma200": 92.2305,
+    "rsi14": 36.37,
+    "macd": {
+      "macd": -1.2359,
+      "signal": -1.5052,
+      "hist": 0.2693
+    },
+    "atr14": 4.5661,
+    "high_52w": 111.88,
+    "low_52w": 72.72,
+    "pct_from_high": -19.42,
+    "pct_from_low": 23.97,
+    "trend": "down",
+    "bias": "bearish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 99.8
+      },
+      {
+        "type": "support",
+        "price": 81.26
+      }
+    ],
+    "weekly": {
+      "trend": "side",
+      "weeks": 52,
+      "last_close": 90.15
+    },
+    "volume_ratio": 0.62
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 36",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Die Struktur bleibt bearisch (Tages- und Wochentrend abwaerts, Bias bearish, Kurs unter SMA20 88,61 und SMA50 93,74), doch der heutige Sprung +4,61% auf ueberdurchschnittlichem Volumen (1,25) mit zurueckerobertem SMA200 87,72, neutralem RSI 57 und flachem MACD-Histogramm spricht gegen einen frischen Short. Das schwache, tech-lastig abwaertsgerichtete Makro-Bild (NQ100 down, S&P woechentlich down) stuetzt keinen Long. Bei widerspruechlicher Lage und negativ laufender Konviktions-3-Statistik bleibt FLAT die disziplinierte Wahl.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "symbol": "XRP/USD",
+  "display": "XRP/USD",
+  "asset_class": "crypto",
+  "track": "technical",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T03:37:09.913209+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 0.7493,
+    "change_pct": 1.53117,
+    "currency": null
+  },
+  "technical": {
+    "last_close": 0.7493,
+    "change_pct": 1.5311653116531134,
+    "sma20": 0.9075,
+    "sma50": 1.0845,
+    "sma200": 1.2026,
+    "rsi14": 19.43,
+    "macd": {
+      "macd": -0.0819,
+      "signal": -0.071,
+      "hist": -0.0109
+    },
+    "atr14": 0.0623,
+    "high_52w": 1.5727,
+    "low_52w": 0.7356,
+    "pct_from_high": -52.36,
+    "pct_from_low": 1.86,
+    "trend": "down",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 0.9837
+      },
+      {
+        "type": "support",
+        "price": 0.7356
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 36,
+      "last_close": 0.7493
+    },
+    "volume_ratio": null
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 19",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Strukturell klar baerisch (Kurs 1,1011 unter SMA20 1,1019, SMA50 1,1149 und weit unter SMA200 1,3898, Wochentrend seit 36 Wochen abwaerts, rund 53% unter dem 52w-Hoch), doch der Kurs sitzt nur 5,9% ueber dem 52w-Tief direkt am Support 1,0675 mit drehendem MACD-Histogramm (+0,0019) und neutralem RSI 53,7 - ein frischer Short liefe unmittelbar in den Support, ein Long gegen den Wochentrend ohne Volumenbestaetigung (volume_ratio null) waere unstimmig. Bei risk-off-lastigem Makro (NQ und Gold abwaerts, S&P Wochentrend abwaerts, BTC nur seitwaerts) und klar negativer Krypto-Bilanz im Track Record (avg_R -0,45) fehlt fuer beide Richtungen die Stimmigkeit: FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

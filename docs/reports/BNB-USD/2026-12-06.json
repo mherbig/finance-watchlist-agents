@@ -1,0 +1,67 @@
+{
+  "symbol": "BNB/USD",
+  "display": "BNB/USD",
+  "asset_class": "crypto",
+  "track": "technical",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T03:37:09.913209+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 442.57,
+    "change_pct": 4.10227,
+    "currency": null
+  },
+  "technical": {
+    "last_close": 442.57,
+    "change_pct": 4.102274598358148,
+    "sma20": 539.102,
+    "sma50": 634.6688,
+    "sma200": 647.5264,
+    "rsi14": 19.55,
+    "macd": {
+      "macd": -47.8379,
+      "signal": -39.3021,
+      "hist": -8.5357
+    },
+    "atr14": 33.5164,
+    "high_52w": 799.41,
+    "low_52w": 425.13,
+    "pct_from_high": -44.64,
+    "pct_from_low": 4.1,
+    "trend": "down",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 597.47
+      },
+      {
+        "type": "support",
+        "price": 425.13
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 36,
+      "last_close": 442.57
+    },
+    "volume_ratio": null
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 20",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Wochentrend seit 36 Wochen klar abwaerts, Kurs 572,92 unter SMA50/200 und rund 40% unter dem 52W-Hoch - fuer LONG fehlt jede Bestaetigung. Ein SHORT verbietet sich jedoch: der Kurs sitzt direkt auf Support 564,9, nur 4,8% ueber dem 52W-Tief, RSI 49 ist neutral und das MACD-Histogramm dreht positiv (+0,60), ohne Volumenbestaetigung (volume_ratio null). Bei negativem Track Record der Klasse Crypto (avg_R -0,45) bleibt FLAT die disziplinierte Wahl.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

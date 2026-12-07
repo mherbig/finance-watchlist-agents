@@ -1,0 +1,67 @@
+{
+  "symbol": "VOW3",
+  "display": "VOWGE",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T03:55:59.630847+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 64.0,
+    "change_pct": -0.9288,
+    "currency": "EUR"
+  },
+  "technical": {
+    "last_close": 64.0,
+    "change_pct": -0.9287902295562043,
+    "sma20": 66.456,
+    "sma50": 68.0824,
+    "sma200": 78.923,
+    "rsi14": 41.85,
+    "macd": {
+      "macd": -0.9201,
+      "signal": -0.9375,
+      "hist": 0.0173
+    },
+    "atr14": 1.9657,
+    "high_52w": 108.5999984741211,
+    "low_52w": 62.36000061035156,
+    "pct_from_high": -41.07,
+    "pct_from_low": 2.63,
+    "trend": "down",
+    "bias": "bearish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 70.2
+      },
+      {
+        "type": "support",
+        "price": 62.36
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 52,
+      "last_close": 64.0
+    },
+    "volume_ratio": 1.08
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 42",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "VOWGE (71,46 EUR) bleibt in einem intakten Abwaertstrend: Kurs unter SMA20/50/200, Wochentrend seit 52 Wochen abwaerts und nur 2,2% ueber dem 52-Wochen-Tief bzw. der Unterstuetzung bei 69,94. RSI 33,6 und der drehende MACD (Hist +0,48) zeigen nur Stabilisierung, waehrend das risk-off-Makrobild (NQ100 abwaerts, S&P/GER40 seitwaerts mit Wochentrend abwaerts) eine Erholung nicht bestaetigt. Long gegen den klaren Wochentrend ist nicht begruendbar, Short direkt an der Unterstuetzung kein sauberes Setup - daher FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

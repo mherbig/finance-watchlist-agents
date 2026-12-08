@@ -1,0 +1,67 @@
+{
+  "symbol": "MSFT",
+  "display": "MSFT",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:02:59.039196+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 458.57001,
+    "change_pct": 1.90445,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 458.57001,
+    "change_pct": 1.9044466666666722,
+    "sma20": 497.399,
+    "sma50": 515.5892,
+    "sma200": 447.4254,
+    "rsi14": 23.44,
+    "macd": {
+      "macd": -15.9565,
+      "signal": -11.3239,
+      "hist": -4.6326
+    },
+    "atr14": 16.2871,
+    "high_52w": 555.79999,
+    "low_52w": 352.82999,
+    "pct_from_high": -17.49,
+    "pct_from_low": 29.97,
+    "trend": "down",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 545.18
+      },
+      {
+        "type": "support",
+        "price": 450.0
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 53,
+      "last_close": 458.57001
+    },
+    "volume_ratio": 0.8
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 23",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Struktur klar bearisch: Tages- und Wochentrend abwaerts, Kurs unter SMA20/50/200, Bias bearish, und der NQ100 (Trend abwaerts) liefert keinen Tech-Rueckenwind. Ein Short ist dennoch unsauber, da RSI mit ~47 neutral ist, das MACD-Histogramm positiv dreht (+0,45), das Volumen unterdurchschnittlich bleibt (0,64) und der Kurs nur ~8% ueber dem 52W-Tief direkt an der Unterstuetzung 368,57 sitzt. Ein Long gegen den Abwaertstrend hat keine Basis, daher diszipliniert FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "symbol": "NVDA",
+  "display": "NVIDIA",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:02:59.039196+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 130.87,
+    "change_pct": -5.72005,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 130.87,
+    "change_pct": -5.720048987825082,
+    "sma20": 154.2905,
+    "sma50": 192.8276,
+    "sma200": 201.4802,
+    "rsi14": 39.39,
+    "macd": {
+      "macd": -14.2996,
+      "signal": -14.6021,
+      "hist": 0.3025
+    },
+    "atr14": 13.315,
+    "high_52w": 239.24001,
+    "low_52w": 125.53,
+    "pct_from_high": -45.3,
+    "pct_from_low": 4.25,
+    "trend": "down",
+    "bias": "bearish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 178.67
+      },
+      {
+        "type": "support",
+        "price": 125.53
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 53,
+      "last_close": 130.87
+    },
+    "volume_ratio": 0.86
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 39",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "NVDA steht bei 206,84 mit Tages- und Wochentrend 'side' und neutralem Bias, unter der SMA50 (209,18) und dem Widerstand 212,50 gefangen; der leicht positive MACD (Hist +0,77) liefert keinen bestaetigten Ausbruch, zumal das Volumen mit Ratio 0,86 unterdurchschnittlich ist. Der Tech-Leitmarkt NQ100 ist auf Tages- wie Wochenbasis klar abwaerts und S&P500 woechentlich schwach, was gegen einen frischen LONG spricht, waehrend Kurs ueber SMA200 und RSI 60 einen SHORT nicht rechtfertigen. Bei diesem widerspruechlichen Bild und schwacher Trefferbilanz der Konviktionsstufe 3 lautet das Urteil FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "symbol": "AAPL",
+  "display": "APPLE",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:09:22.905479+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 354.049988,
+    "change_pct": 1.31345,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 354.049988,
+    "change_pct": 1.3134545102001463,
+    "sma20": 351.692,
+    "sma50": 345.178,
+    "sma200": 307.8938,
+    "rsi14": 52.26,
+    "macd": {
+      "macd": 1.5149,
+      "signal": 2.1546,
+      "hist": -0.6397
+    },
+    "atr14": 7.4729,
+    "high_52w": 358.54001,
+    "low_52w": 246.63,
+    "pct_from_high": -1.25,
+    "pct_from_low": 43.56,
+    "trend": "up",
+    "bias": "bullish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 358.54
+      },
+      {
+        "type": "support",
+        "price": 342.56
+      }
+    ],
+    "weekly": {
+      "trend": "up",
+      "weeks": 53,
+      "last_close": 354.049988
+    },
+    "volume_ratio": 0.91
+  },
+  "fundamental": null,
+  "headline": "Trend up, RSI 52",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Tages- und Wochentrend klar aufwaerts (333,02 ueber SMA20/50/200, MACD-Hist +0,91), doch der Market-Einstieg zum Schluss liegt praktisch am 52W-Hoch/Widerstand 333,74 (nur -0,22%) nach einem +3,53%-Tag bei RSI 68 - schlechtes Chance/Risiko. Das Volumen bestaetigt den Ausbruch nicht (volume_ratio 0,74 < 1) und das Makrobild ist risk-off fuer Tech (NQ100 taeglich und woechentlich down, S&P500 woechentlich down). Kein Nachlaufen ins Hoch, abwarten.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "symbol": "GOOGL",
+  "display": "GOOGLE",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:09:22.905479+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 284.54999,
+    "change_pct": -1.11208,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 284.54999,
+    "change_pct": -1.1120799304952287,
+    "sma20": 285.2495,
+    "sma50": 309.0662,
+    "sma200": 335.5698,
+    "rsi14": 52.35,
+    "macd": {
+      "macd": -4.7151,
+      "signal": -7.1369,
+      "hist": 2.4218
+    },
+    "atr14": 11.6979,
+    "high_52w": 402.62,
+    "low_52w": 265.29001,
+    "pct_from_high": -29.33,
+    "pct_from_low": 7.26,
+    "trend": "down",
+    "bias": "bearish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 299.98
+      },
+      {
+        "type": "support",
+        "price": 265.29
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 53,
+      "last_close": 284.54999
+    },
+    "volume_ratio": 0.89
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 52",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Tages- und Wochentrend zeigen klar abwaerts (319,74 unter SMA20/50/200, MACD-Hist -3,80), doch RSI 26,46 ist extrem ueberverkauft und der Kurs sitzt direkt auf der Unterstuetzung 317,69 - ein frischer Market-Short zum Schluss hat damit schlechte Asymmetrie (Bounce-Risiko), waehrend ein Long gegen den bearischen Wochentrend bei unterdurchschnittlichem Volumen (0,92) nicht gedeckt ist. Bei bearisch-neutralem Tech-Makro (NQ100 down/down) und schwachem Track Record (Konviktion 3 avg_R -0,17) ist FLAT diszipliniert.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

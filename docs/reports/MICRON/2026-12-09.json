@@ -1,0 +1,67 @@
+{
+  "symbol": "MU",
+  "display": "MICRON",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:09:22.905479+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 665.15002,
+    "change_pct": -1.91264,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 665.15002,
+    "change_pct": -1.9126378812009621,
+    "sma20": 704.6755,
+    "sma50": 839.4324,
+    "sma200": 787.963,
+    "rsi14": 46.17,
+    "macd": {
+      "macd": -37.17,
+      "signal": -47.2033,
+      "hist": 10.0334
+    },
+    "atr14": 66.2321,
+    "high_52w": 1213.56006,
+    "low_52w": 225.52,
+    "pct_from_high": -45.19,
+    "pct_from_low": 194.94,
+    "trend": "down",
+    "bias": "bearish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 811.3
+      },
+      {
+        "type": "support",
+        "price": 594.51
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 53,
+      "last_close": 665.15002
+    },
+    "volume_ratio": 0.7
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 46",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Der -7,0%-Tag drueckte MU (920,95) unter SMA20 (975,8) und SMA50 (955,4), und das negative MACD-Histogramm (-6,38) samt schwachem Tech-Makro (NQ100 down) deutet bearisch. Dem stehen jedoch der als 'side' klassifizierte Tages- und Wochentrend, ein neutrales RSI (44), unterdurchschnittliches Volumen (0,83) sowie die nahe Unterstuetzung bei 848,95 gegenueber, sodass ein Short direkt in die Schlusskerze eines Kapitulationstages hohes Rueckpraller-Risiko traegt. Angesichts dieses Widerspruchs und der negativen Bilanz auf Konviktionsstufe 3 bleibt die disziplinierte Wahl FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

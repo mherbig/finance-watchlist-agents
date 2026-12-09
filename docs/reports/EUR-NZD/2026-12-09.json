@@ -1,0 +1,67 @@
+{
+  "symbol": "EUR/NZD",
+  "display": "EUR/NZD",
+  "asset_class": "forex",
+  "track": "technical",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:09:22.905479+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 2.00389,
+    "change_pct": -0.20319029,
+    "currency": null
+  },
+  "technical": {
+    "last_close": 2.00411,
+    "change_pct": -0.19223394771834115,
+    "sma20": 2.0047,
+    "sma50": 1.9948,
+    "sma200": 1.986,
+    "rsi14": 52.46,
+    "macd": {
+      "macd": 0.0032,
+      "signal": 0.0033,
+      "hist": -0.0001
+    },
+    "atr14": 0.0123,
+    "high_52w": 2.02343,
+    "low_52w": 1.94714,
+    "pct_from_high": -0.95,
+    "pct_from_low": 2.93,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 2.0138
+      },
+      {
+        "type": "support",
+        "price": 1.9965
+      }
+    ],
+    "weekly": {
+      "trend": "side",
+      "weeks": 37,
+      "last_close": 2.00411
+    },
+    "volume_ratio": null
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 52",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Struktur klar bearisch: Kurs 1.96038 unter SMA20/50/200, Tages- und Wochentrend seit 38 Wochen down, dazu EUR-Schwaeche im Makro (EUR/USD down). Ein Short ist jedoch direkt an der Unterstuetzung 1.9549 und nur 0.68% ueber dem 52W-Tief schlecht platziert, mit RSI14 32.81 (ueberverkauft) und leicht positivem MACD-Histogramm (+0.0007) als Bounce-Risiko. Fuer einen Long gegen den intakten Wochentrend fehlt jede Umkehr- und Volumenbestaetigung (volume_ratio null); bei negativ laufender Forex-Klasse (avg_R -0.25) ist FLAT die konsistente Wahl.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

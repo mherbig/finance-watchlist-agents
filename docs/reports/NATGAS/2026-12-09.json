@@ -1,0 +1,67 @@
+{
+  "symbol": "NATGAS",
+  "display": "NATGAS",
+  "asset_class": "energy",
+  "track": "technical",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:09:22.905479+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 3.593,
+    "change_pct": -0.3881,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 3.5929999351501465,
+    "change_pct": -0.38813908917760137,
+    "sma20": 3.3886,
+    "sma50": 3.1591,
+    "sma200": 2.9878,
+    "rsi14": 56.91,
+    "macd": {
+      "macd": 0.1368,
+      "signal": 0.123,
+      "hist": 0.0138
+    },
+    "atr14": 0.2118,
+    "high_52w": 7.460000038146973,
+    "low_52w": 2.5230000019073486,
+    "pct_from_high": -51.84,
+    "pct_from_low": 42.41,
+    "trend": "up",
+    "bias": "bullish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 3.659
+      },
+      {
+        "type": "support",
+        "price": 3.122
+      }
+    ],
+    "weekly": {
+      "trend": "up",
+      "weeks": 53,
+      "last_close": 3.5929999351501465
+    },
+    "volume_ratio": 0.04
+  },
+  "fundamental": null,
+  "headline": "Trend up, RSI 57",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Tages- und Wochentrend zeigen klar abwaerts (Kurs 2,888 unter SMA20/50/200, MACD-Histogramm negativ), ein Long ist damit ausgeschlossen. Ein Short ueberzeugt aber ebenso wenig: RSI 24 ist stark ueberverkauft, der Kurs sitzt direkt auf der Unterstuetzung 2,858 knapp ueber dem 52-Wochen-Tief, und das Volumenverhaeltnis 0,84 bestaetigt keinen Ausbruch nach unten. Schlechtes Chance-Risiko-Verhaeltnis auf beiden Seiten, daher FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

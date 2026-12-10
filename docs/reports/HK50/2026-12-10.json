@@ -1,0 +1,67 @@
+{
+  "symbol": "HSI",
+  "display": "HK50",
+  "asset_class": "index",
+  "track": "technical",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T10:49:21.703233+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 22424.43,
+    "change_pct": -0.084,
+    "currency": "HKD"
+  },
+  "technical": {
+    "last_close": 22424.4296875,
+    "change_pct": -0.08403124402791619,
+    "sma20": 22694.2998,
+    "sma50": 23413.9403,
+    "sma200": 24809.3534,
+    "rsi14": 50.28,
+    "macd": {
+      "macd": -326.949,
+      "signal": -350.0045,
+      "hist": 23.0555
+    },
+    "atr14": 378.5812,
+    "high_52w": 27968.08984375,
+    "low_52w": 21966.009765625,
+    "pct_from_high": -19.82,
+    "pct_from_low": 2.09,
+    "trend": "down",
+    "bias": "bearish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 23753.8398
+      },
+      {
+        "type": "support",
+        "price": 21966.0098
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 53,
+      "last_close": 22424.4296875
+    },
+    "volume_ratio": 0.75
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 50",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Tages- und Wochentrend sind seitwaerts, der RSI von 74 ist klar ueberkauft und der Ausbruch ueber 25211 erfolgt bei unterdurchschnittlichem Volumen (Ratio 0,75), waehrend der Kurs weiter unter der SMA200 (25772) notiert. Das starke MACD-Momentum verbietet ein SHORT, rechtfertigt aber angesichts des Risk-off-Makrobildes (NQ100 und S&P schwach) kein LONG. Die klar negative Index-Klasse im Track Record (avg_R -0,51) untermauert die Zurueckhaltung.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

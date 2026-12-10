@@ -1,0 +1,67 @@
+{
+  "symbol": "RACE",
+  "display": "FERRARI",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T10:49:21.703233+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 413.25,
+    "change_pct": 0.73126143,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 413.25,
+    "change_pct": 0.7312614259597806,
+    "sma20": 405.352,
+    "sma50": 401.0414,
+    "sma200": 376.9857,
+    "rsi14": 51.4,
+    "macd": {
+      "macd": 1.163,
+      "signal": 0.4082,
+      "hist": 0.7548
+    },
+    "atr14": 8.5314,
+    "high_52w": 436.54001,
+    "low_52w": 314.63,
+    "pct_from_high": -5.34,
+    "pct_from_low": 31.34,
+    "trend": "up",
+    "bias": "bullish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 415.76
+      },
+      {
+        "type": "support",
+        "price": 392.47
+      }
+    ],
+    "weekly": {
+      "trend": "up",
+      "weeks": 53,
+      "last_close": 413.25
+    },
+    "volume_ratio": 0.93
+  },
+  "fundamental": null,
+  "headline": "Trend up, RSI 51",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Widerspruechliches Tagesbild: RSI 26.4 ist stark ueberverkauft direkt am Support 359.44 (Bounce-Argument), doch das MACD-Histogramm bleibt klar negativ (-2.85, MACD unter Signal), der Kurs notiert unter SMA20 und SMA200, und Tages- wie Wochentrend sind nur seitwaerts. Das Volumen ist mit Ratio 0.61 unterdurchschnittlich und das Risk-off-Makro (NQ100 down, S&P500 Wochentrend down) liefert keinen Rueckenwind fuer einen Luxus-Autowert 29% unter dem 52-Wochen-Hoch. Kein stimmiges LONG- oder SHORT-Setup, daher FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "symbol": "PFE",
+  "display": "PFIZER",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T11:54:13.973003+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 28.049999,
+    "change_pct": -1.12796,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 28.049999,
+    "change_pct": -1.127955586887562,
+    "sma20": 28.3805,
+    "sma50": 28.9134,
+    "sma200": 27.1026,
+    "rsi14": 56.8,
+    "macd": {
+      "macd": -0.1501,
+      "signal": -0.1671,
+      "hist": 0.017
+    },
+    "atr14": 0.6314,
+    "high_52w": 30.79,
+    "low_52w": 23.67,
+    "pct_from_high": -8.9,
+    "pct_from_low": 18.5,
+    "trend": "down",
+    "bias": "bearish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 28.92
+      },
+      {
+        "type": "support",
+        "price": 27.4
+      }
+    ],
+    "weekly": {
+      "trend": "side",
+      "weeks": 53,
+      "last_close": 28.049999
+    },
+    "volume_ratio": 1.08
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 57",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Der Kurs (24.54) liegt unter SMA50 (25.15) und SMA200 (25.84), der Wochentrend ist seit 52 Wochen abwaerts und der Tag schloss -1.88% bei seitwaertsgerichtetem Tagestrend und neutralem Bias, mit Widerstand direkt darueber bei 25.14. Das leicht positive Momentum (RSI 62, MACD-Hist +0.10) wird durch unterdurchschnittliches Volumen (ratio 0.66) nicht bestaetigt und trifft auf ein risk-off-Makrobild (NQ abwaerts, S&P und Gold im Wochentrend abwaerts). Gegen den klaren Wochenabwaertstrend und bei negativ laufender Konviktionsstufe 3 (avg_R -0.17) bleibt FLAT die disziplinierte Wahl.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

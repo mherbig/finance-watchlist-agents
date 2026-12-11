@@ -1,0 +1,67 @@
+{
+  "symbol": "NFLX",
+  "display": "NETFLIX",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T11:54:13.973003+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 59.99,
+    "change_pct": 0.083421843,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 59.99,
+    "change_pct": 0.08341675008342386,
+    "sma20": 59.826,
+    "sma50": 63.9172,
+    "sma200": 78.6919,
+    "rsi14": 56.28,
+    "macd": {
+      "macd": -1.2508,
+      "signal": -1.5733,
+      "hist": 0.3225
+    },
+    "atr14": 1.9207,
+    "high_52w": 107.79,
+    "low_52w": 56.73,
+    "pct_from_high": -44.35,
+    "pct_from_low": 5.75,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 62.69
+      },
+      {
+        "type": "support",
+        "price": 56.73
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 53,
+      "last_close": 59.99
+    },
+    "volume_ratio": 0.97
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 56",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Tages- und Wochentrend klar abwaerts (Kurs unter SMA20/50/200, MACD negativ, 52 Wochen down), doch RSI14 bei 29 ist stark ueberverkauft und der Kurs sitzt mit nur +3,7% direkt auf dem 52-Wochen-Tief bzw. Support 67,60 - ein frischer Short traegt hohes Bounce-Risiko, ein Long gegen den intakten Abwaertstrend ist nicht vertretbar. Volume-Ratio 0,73 liefert keinen Ausbruchsimpuls und das Makro-Bild (NQ100 down/down, S&P down) stuetzt nicht, daher ist Abwarten die disziplinierte Wahl.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

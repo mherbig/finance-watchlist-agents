@@ -1,0 +1,67 @@
+{
+  "symbol": "XAU/USD",
+  "display": "XAU",
+  "asset_class": "metal",
+  "track": "technical",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T12:10:07.163104+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 3729.05451,
+    "change_pct": 0.21518188,
+    "currency": null
+  },
+  "technical": {
+    "last_close": 3729.05451,
+    "change_pct": 0.21518188148681788,
+    "sma20": 3689.3288,
+    "sma50": 3823.3041,
+    "sma200": 4221.4781,
+    "rsi14": 59.51,
+    "macd": {
+      "macd": -14.3913,
+      "signal": -29.8533,
+      "hist": 15.462
+    },
+    "atr14": 78.3933,
+    "high_52w": 5400.25,
+    "low_52w": 3520.57004,
+    "pct_from_high": -30.95,
+    "pct_from_low": 5.92,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 3793.5127
+      },
+      {
+        "type": "support",
+        "price": 3547.5312
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 47,
+      "last_close": 3729.05451
+    },
+    "volume_ratio": null
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 60",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Tages- und Wochentrend (37 Wochen) sind abwaerts, der Kurs 4055,98 liegt unter SMA20/50/200 - strukturell bearisch. Fuer einen SHORT fehlt der Ausloeser: Der Kurs sitzt nur 1,99% ueber dem 52W-Tief bei 3976,78 (starke Auffangzone), das MACD-Histogramm dreht mit +8,05 nach oben und RSI14 (57) bestaetigt keine Schwaeche. Ein LONG widerspricht dem Wochenabwaertstrend ohne Volumenbestaetigung (volume_ratio null); bei negativem Track Record in Metall und Konviktion 3 rechtfertigt dieser Widerspruch FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

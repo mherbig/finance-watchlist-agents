@@ -2,44 +2,44 @@
   "anchors": {
     "GER40": {
       "trend": "down",
-      "weekly_trend": "down",
-      "change_pct": -1.82,
-      "rsi14": 46.88
+      "weekly_trend": "side",
+      "change_pct": -1.13,
+      "rsi14": 49.64
     },
     "NQ100": {
       "trend": "down",
       "weekly_trend": "down",
-      "change_pct": -3.25,
-      "rsi14": 46.73
+      "change_pct": 1.28,
+      "rsi14": 59.1
     },
     "S&P500": {
       "trend": "down",
       "weekly_trend": "down",
-      "change_pct": -2.91,
-      "rsi14": 45.05
+      "change_pct": 0.28,
+      "rsi14": 57.35
     },
     "EUR/USD": {
       "trend": "down",
       "weekly_trend": "down",
-      "change_pct": 0.6,
-      "rsi14": 36.55
+      "change_pct": 0.01,
+      "rsi14": 26.89
     },
     "BTC/USD": {
       "trend": "down",
       "weekly_trend": "down",
-      "change_pct": 0.03,
-      "rsi14": 27.89
+      "change_pct": 1.43,
+      "rsi14": 30.12
     },
     "XAU": {
       "trend": "side",
       "weekly_trend": "down",
-      "change_pct": 1.08,
-      "rsi14": 60.43
+      "change_pct": 0.22,
+      "rsi14": 59.51
     }
   },
   "vol_regime": {
     "symbols": 80,
-    "median_atr_pct": 2.256
+    "median_atr_pct": 2.151
   },
-  "generated_at": "2026-12-11T11:54:14.244060+00:00"
+  "generated_at": "2026-12-12T12:10:07.332939+00:00"
 }

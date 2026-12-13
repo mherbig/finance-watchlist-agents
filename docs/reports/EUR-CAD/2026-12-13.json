@@ -1,0 +1,67 @@
+{
+  "symbol": "EUR/CAD",
+  "display": "EUR/CAD",
+  "asset_class": "forex",
+  "track": "technical",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T09:58:55.027023+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 1.55146,
+    "change_pct": 0.0070905985,
+    "currency": null
+  },
+  "technical": {
+    "last_close": 1.55146,
+    "change_pct": 0.007090598510977825,
+    "sma20": 1.5517,
+    "sma50": 1.5631,
+    "sma200": 1.597,
+    "rsi14": 43.52,
+    "macd": {
+      "macd": -0.0046,
+      "signal": -0.0059,
+      "hist": 0.0013
+    },
+    "atr14": 0.0073,
+    "high_52w": 1.62563,
+    "low_52w": 1.53921,
+    "pct_from_high": -4.56,
+    "pct_from_low": 0.8,
+    "trend": "down",
+    "bias": "bearish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 1.565
+      },
+      {
+        "type": "support",
+        "price": 1.5392
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 36,
+      "last_close": 1.55146
+    },
+    "volume_ratio": null
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 44",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Der Tagestrend ist abwaerts (Kurs 1,60355 unter SMA20/50/200), doch das Bild ist richtungslos: RSI 40,5 ohne Momentum-Edge, MACD-Histogramm quasi flach (-0,0001) und der Wochentrend seit 38 Wochen seitwaerts, wobei der Kurs direkt auf der Unterstuetzung 1,6024 mit Bounce-Risiko sitzt. Makro ist nur leicht euro-negativ (EUR/USD schwach) und nicht CAD-spezifisch, Volumendaten fehlen, und die Forex-Bilanz ist klar negativ (avg_R -0,25). Ohne stimmiges gerichtetes Setup daher FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

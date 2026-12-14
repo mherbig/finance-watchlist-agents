@@ -1,0 +1,28 @@
+{
+  "symbol": "EUR/USD",
+  "display": "EUR/USD",
+  "asset_class": "forex",
+  "track": "technical",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T10:03:59.511584+00:00",
+  "available": false,
+  "snapshot": null,
+  "technical": null,
+  "fundamental": null,
+  "headline": "Daten nicht verfügbar.",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Tages- und Wochentrend (38 Wochen) zeigen abwaerts, der Kurs 1,13761 liegt unter SMA20/50/200 - ein Long scheidet aus. Fuer einen frischen Short ist die Lage aber ungeeignet: Der Kurs klebt direkt am Support 1,1372 und nur 0,15 Prozent ueber dem 52-Wochen-Tief 1,13586, RSI 49 ist neutral ohne Abwaertsmomentum und die Volumenbestaetigung fehlt (volume_ratio null). Da Forex im Track Record mit avg_R -0,25 und Konviktion 3 mit -0,17 klar negativ laufen, ist Abwarten die disziplinierte Wahl.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

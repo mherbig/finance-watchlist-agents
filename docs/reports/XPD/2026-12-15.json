@@ -1,0 +1,67 @@
+{
+  "symbol": "XPD/USD",
+  "display": "XPD",
+  "asset_class": "metal",
+  "track": "technical",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T16:06:49.315313+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 898.5,
+    "change_pct": 3.2403,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 898.5,
+    "change_pct": 3.2402634267001287,
+    "sma20": 908.61,
+    "sma50": 994.918,
+    "sma200": 1280.631,
+    "rsi14": 56.5,
+    "macd": {
+      "macd": -28.1598,
+      "signal": -32.2863,
+      "hist": 4.1265
+    },
+    "atr14": 26.9357,
+    "high_52w": 2169.89990234375,
+    "low_52w": 831.0999755859375,
+    "pct_from_high": -58.59,
+    "pct_from_low": 8.11,
+    "trend": "down",
+    "bias": "bearish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 974.6
+      },
+      {
+        "type": "support",
+        "price": 831.1
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 53,
+      "last_close": 898.5
+    },
+    "volume_ratio": 10.16
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 56",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "XPD/USD notiert bei 1253 direkt an der SMA20, aber unter SMA50/200 mit Tagestrend seitwaerts, neutralem Bias und RSI 49 - fuer einen Long fehlt bei klar abwaertsgerichtetem Wochentrend und schwachem Metall-Makro (XAU Tages- und Wochentrend down) die Grundlage. Fuer einen frischen Short spricht wenig: das MACD-Histogramm dreht positiv (+5,8, nachlassende Abwaertsdynamik) und der Kurs sitzt naeher an der Unterstuetzung 1200 als an der Resistance 1302,9 - ein schlechter Verkaufseinstieg. Zusammen mit dem leicht negativen Metall-Track-Record und der widerspruechlichen Lage ist FLAT die disziplinierte Wahl.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

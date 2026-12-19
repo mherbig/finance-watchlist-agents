@@ -2,26 +2,26 @@
   "anchors": {
     "GER40": {
       "trend": "down",
-      "weekly_trend": "down",
-      "change_pct": -1.27,
-      "rsi14": 41.99
+      "weekly_trend": "side",
+      "change_pct": 1.42,
+      "rsi14": 44.84
     },
     "NQ100": {
       "trend": "side",
       "weekly_trend": "side",
-      "change_pct": 4.39,
-      "rsi14": 55.47
+      "change_pct": 1.53,
+      "rsi14": 56.04
     },
     "S&P500": {
       "trend": "side",
       "weekly_trend": "down",
-      "change_pct": 3.19,
-      "rsi14": 45.15
+      "change_pct": 1.46,
+      "rsi14": 48.02
     }
   },
   "vol_regime": {
     "symbols": 20,
-    "median_atr_pct": 2.269
+    "median_atr_pct": 2.267
   },
-  "generated_at": "2026-12-18T01:36:32.322726+00:00"
+  "generated_at": "2026-12-19T01:28:13.324464+00:00"
 }

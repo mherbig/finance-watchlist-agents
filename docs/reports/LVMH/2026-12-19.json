@@ -1,0 +1,67 @@
+{
+  "symbol": "MC",
+  "display": "LVMH",
+  "asset_class": "stock",
+  "track": "fundamental",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T01:28:13.250267+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 368.05,
+    "change_pct": 2.8935,
+    "currency": "EUR"
+  },
+  "technical": {
+    "last_close": 362.95001220703125,
+    "change_pct": 1.4677103217322176,
+    "sma20": 388.965,
+    "sma50": 392.177,
+    "sma200": 444.9122,
+    "rsi14": 22.3,
+    "macd": {
+      "macd": -7.2194,
+      "signal": -3.3245,
+      "hist": -3.8949
+    },
+    "atr14": 9.0786,
+    "high_52w": 652.0999755859375,
+    "low_52w": 357.70001220703125,
+    "pct_from_high": -44.34,
+    "pct_from_low": 1.47,
+    "trend": "down",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 401.05
+      },
+      {
+        "type": "support",
+        "price": 357.7
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 51,
+      "last_close": 362.95001220703125
+    },
+    "volume_ratio": 1.13
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 22",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Kurs unter SMA20/50/200 mit bearischem MACD (Hist -4,14), RSI 37 und seitwaertsem Wochentrend spricht strukturell bearisch, doch der +1,8%-Tag mit ueberdurchschnittlichem Volumen (1,38) direkt am ungebrochenen Support 453,55 knapp ueber dem 52W-Tief laesst Stabilisierung wie Bear-Rally gleichermassen offen. Fuer den Short fehlt der Support-Bruch, fuer den Long die bestaetigte Umkehr, dazu ist das Makro-Bild breit risk-off und Konviktion 3 laeuft im Track Record negativ. Daher FLAT bis Support bricht oder eine Umkehr bestaetigt ist.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

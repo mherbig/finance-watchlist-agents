@@ -1,0 +1,67 @@
+{
+  "symbol": "NDX",
+  "display": "NQ100",
+  "asset_class": "index",
+  "track": "technical",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T01:24:49.106754+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 27826.762,
+    "change_pct": 1.5342,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 27826.759765625,
+    "change_pct": 1.5342124654896445,
+    "sma20": 26634.1245,
+    "sma50": 27869.4482,
+    "sma200": 28239.8691,
+    "rsi14": 56.04,
+    "macd": {
+      "macd": -248.572,
+      "signal": -422.5129,
+      "hist": 173.9409
+    },
+    "atr14": 630.9065,
+    "high_52w": 31224.470703125,
+    "low_52w": 22953.380859375,
+    "pct_from_high": -10.88,
+    "pct_from_low": 21.23,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 27826.7598
+      },
+      {
+        "type": "support",
+        "price": 25028.9805
+      }
+    ],
+    "weekly": {
+      "trend": "side",
+      "weeks": 52,
+      "last_close": 27826.759765625
+    },
+    "volume_ratio": 1.37
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 56",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Das Bild ist klar bearisch: Tages- und Wochentrend abwaerts (53 Wochen), Kurs unter SMA20/50, MACD-Histogramm weitet sich negativ aus (-110). Gegen einen frischen Short spricht der scharfe -3%-Tag bei nur unterdurchschnittlichem Volumen (ratio 0,86) und noch nicht ueberverkauftem RSI (41), was Rueckprallerisiko birgt, zumal S&P nur seitwaerts und GER40 mit RSI 28 stark ueberverkauft ist. Da die Asset-Klasse Index im Track Record klar negativ laeuft (avg_R -0,51), bleibe ich bei diesem Widerspruch diszipliniert FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

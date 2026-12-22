@@ -1,0 +1,28 @@
+{
+  "symbol": "CAD/JPY",
+  "display": "CAD/JPY",
+  "asset_class": "forex",
+  "track": "technical",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T03:24:10.564611+00:00",
+  "available": false,
+  "snapshot": null,
+  "technical": null,
+  "fundamental": null,
+  "headline": "Daten nicht verfügbar.",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Der Trend ist intakt (Kurs ueber SMA20/50/200, Tages- und Wochentrend 'up' seit 38 Wochen, MACD-Histogramm leicht positiv +0,059), doch RSI14 76,93 ist extrem ueberkauft und der Kurs klebt bei 116,18 direkt unter Widerstand 116,35 und nur 0,91% unter dem 52-Wochen-Hoch, ohne bestaetigten Ausbruch und ohne Volumen-Signal (volume_ratio null). Ein risk-off Makro (NQ100/S&P/Gold down) mit JPY-Safe-Haven-Risiko und die negativ laufende Assetklasse Forex (avg_R -0,25) sprechen gegen einen Long-Nachkauf auf diesem Niveau; kein sauberes Setup zum Schlusskurs, daher FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

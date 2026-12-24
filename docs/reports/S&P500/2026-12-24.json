@@ -1,0 +1,67 @@
+{
+  "symbol": "SPX",
+  "display": "S&P500",
+  "asset_class": "index",
+  "track": "technical",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T02:50:18.640398+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 7378.44,
+    "change_pct": 0.8249,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 7378.43994140625,
+    "change_pct": 0.824945902917029,
+    "sma20": 7228.983,
+    "sma50": 7411.4514,
+    "sma200": 7388.0554,
+    "rsi14": 48.82,
+    "macd": {
+      "macd": -35.6292,
+      "signal": -76.1641,
+      "hist": 40.5349
+    },
+    "atr14": 122.1693,
+    "high_52w": 7818.93017578125,
+    "low_52w": 6343.72021484375,
+    "pct_from_high": -5.63,
+    "pct_from_low": 16.31,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 7405.98
+      },
+      {
+        "type": "support",
+        "price": 6893.46
+      }
+    ],
+    "weekly": {
+      "trend": "side",
+      "weeks": 53,
+      "last_close": 7378.43994140625
+    },
+    "volume_ratio": 0.38
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 49",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Tagestrend seitwaerts (bias neutral), aber Wochentrend klar abwaerts (53 Wochen) und der Kurs (7412) notiert unter SMA20/50 bei negativem MACD-Histogramm (-12.4) und nur neutral-schwachem RSI 43.9. Das Makrobild ist risk-off (NQ100 taeglich und woechentlich abwaerts, EUR/USD und XAU schwach), doch ohne saubere bearische Aufloesung und mit nur durchschnittlichem Volumen (1.02). Bei einem Index-Track-Record von avg_R -0.51 rechtfertigt dieses uneinheitliche Bild keinen Neueinstieg.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "symbol": "CAD/CHF",
+  "display": "CAD/CHF",
+  "asset_class": "forex",
+  "track": "technical",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T02:50:18.640398+00:00",
+  "available": false,
+  "snapshot": null,
+  "technical": null,
+  "fundamental": null,
+  "headline": "Daten nicht verfügbar.",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Tages- und Wochentrend sind up und der Kurs steht ueber SMA20/50/200 mit positivem MACD-Histogramm, doch der Preis 0,57944 klebt direkt unter dem Widerstand 0,5806 und nur -0,52% unter dem 52W-Hoch, RSI14 bei 65,8 ist bereits gestreckt und eine Volumenbestaetigung fehlt (volume_ratio null). Das Makrobild ist klar risk-off ohne CAD-Rueckenwind, und bei negativer Forex-Bilanz im Track Record (avg_R -0,25) ist ein Neueinstieg direkt am Widerstand kein sauberes Setup; ein Short widerspraeche dagegen dem intakten Aufwaertstrend.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

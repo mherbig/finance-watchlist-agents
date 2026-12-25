@@ -1,0 +1,67 @@
+{
+  "symbol": "NDX",
+  "display": "NQ100",
+  "asset_class": "index",
+  "track": "technical",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T02:40:56.518102+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 28003.512,
+    "change_pct": 0.4969,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 28003.51171875,
+    "change_pct": 0.49694047059977997,
+    "sma20": 26997.0535,
+    "sma50": 27653.9798,
+    "sma200": 28298.684,
+    "rsi14": 59.82,
+    "macd": {
+      "macd": 57.3935,
+      "signal": -188.2642,
+      "hist": 245.6577
+    },
+    "atr14": 598.763,
+    "high_52w": 31224.470703125,
+    "low_52w": 22953.380859375,
+    "pct_from_high": -10.32,
+    "pct_from_low": 22.0,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 28003.5117
+      },
+      {
+        "type": "support",
+        "price": 25728.4805
+      }
+    ],
+    "weekly": {
+      "trend": "side",
+      "weeks": 52,
+      "last_close": 28003.51171875
+    },
+    "volume_ratio": 0.08
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 60",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Das Bild ist klar bearisch: Tages- und Wochentrend abwaerts (53 Wochen), Kurs unter SMA20/50, MACD-Histogramm weitet sich negativ aus (-110). Gegen einen frischen Short spricht der scharfe -3%-Tag bei nur unterdurchschnittlichem Volumen (ratio 0,86) und noch nicht ueberverkauftem RSI (41), was Rueckprallerisiko birgt, zumal S&P nur seitwaerts und GER40 mit RSI 28 stark ueberverkauft ist. Da die Asset-Klasse Index im Track Record klar negativ laeuft (avg_R -0,51), bleibe ich bei diesem Widerspruch diszipliniert FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

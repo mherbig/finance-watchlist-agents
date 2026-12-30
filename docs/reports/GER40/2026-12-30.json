@@ -1,0 +1,67 @@
+{
+  "symbol": "DAX",
+  "display": "GER40",
+  "asset_class": "index",
+  "track": "technical",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T02:52:15.209287+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 26493.64,
+    "change_pct": 0.1476,
+    "currency": "EUR"
+  },
+  "technical": {
+    "last_close": 26493.640625,
+    "change_pct": 0.1476513585157934,
+    "sma20": 25693.115,
+    "sma50": 25736.7449,
+    "sma200": 25139.2282,
+    "rsi14": 60.97,
+    "macd": {
+      "macd": 139.9161,
+      "signal": 6.6438,
+      "hist": 133.2724
+    },
+    "atr14": 331.0149,
+    "high_52w": 26771.880859375,
+    "low_52w": 22300.75,
+    "pct_from_high": -1.04,
+    "pct_from_low": 18.8,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 26493.6406
+      },
+      {
+        "type": "support",
+        "price": 24823.3691
+      }
+    ],
+    "weekly": {
+      "trend": "up",
+      "weeks": 52,
+      "last_close": 26493.640625
+    },
+    "volume_ratio": 0.5
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 61",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Widerspruechliches Bild: RSI 28 signalisiert Ueberverkauftheit nahe der Unterstuetzung 24627, doch MACD bleibt klar bearisch (macd 6,9 unter Signal 56, Histogramm -49) und Tages- wie Wochentrend sind seitwaerts-neutral. Das Makro-Umfeld ist breit risk-off (NQ100, S&P500, EUR/USD, XAU schwach), und die Asset-Klasse Index laeuft im Track Record klar negativ (avg_R -0,51, 0 TP bei 4 SL). Ohne stimmiges Setup und gegen ein negatives Makro-Bild bleibe ich FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "symbol": "N225",
+  "display": "Nikkei225",
+  "asset_class": "index",
+  "track": "technical",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T02:52:15.209287+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 60985.36,
+    "change_pct": 0.3778,
+    "currency": "JPY"
+  },
+  "technical": {
+    "last_close": 60985.359375,
+    "change_pct": 0.3778252426610187,
+    "sma20": 59914.2502,
+    "sma50": 60450.5286,
+    "sma200": 62773.3926,
+    "rsi14": 55.43,
+    "macd": {
+      "macd": 89.1573,
+      "signal": -137.8708,
+      "hist": 227.0281
+    },
+    "atr14": 1069.5957,
+    "high_52w": 72366.34375,
+    "low_52w": 50339.48046875,
+    "pct_from_high": -15.73,
+    "pct_from_low": 21.15,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 61609.8984
+      },
+      {
+        "type": "support",
+        "price": 57564.6094
+      }
+    ],
+    "weekly": {
+      "trend": "side",
+      "weeks": 53,
+      "last_close": 60985.359375
+    },
+    "volume_ratio": 0.69
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 55",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Der Kurs (66.423 Close) liegt unter SMA20 (68.240) und SMA50 (66.870), das MACD-Histogramm ist mit -459 klar negativ und RSI14 von 43 zeigt kein Momentum, sodass ein LONG gegen den Abwaertsdruck laeuft. Ein SHORT ist jedoch spaet: Tages- und Wochentrend sind beide 'side', das Volumen (0,85) liegt unter dem Schnitt und der Kurs sitzt direkt auf der Unterstuetzung 64.141 bei ohnehin risikoscheuem Makro (NQ100 down, S&P/XAU/EUR-USD schwach). Da die Index-Klasse im Track-Record mit avg_R -0,51 die schwaechste ist, bleibe ich diszipliniert FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

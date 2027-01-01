@@ -1,0 +1,67 @@
+{
+  "symbol": "CAC40",
+  "display": "FRA40",
+  "asset_class": "index",
+  "track": "technical",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T02:58:31.088217+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 8377.92,
+    "change_pct": -0.3223,
+    "currency": "EUR"
+  },
+  "technical": {
+    "last_close": 8377.919921875,
+    "change_pct": -0.3223059164165717,
+    "sma20": 8281.28,
+    "sma50": 8174.5506,
+    "sma200": 8209.0803,
+    "rsi14": 58.65,
+    "macd": {
+      "macd": 57.6966,
+      "signal": 41.4261,
+      "hist": 16.2704
+    },
+    "atr14": 80.022,
+    "high_52w": 8726.0302734375,
+    "low_52w": 7665.6201171875,
+    "pct_from_high": -3.99,
+    "pct_from_low": 9.29,
+    "trend": "up",
+    "bias": "bullish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 8405.0098
+      },
+      {
+        "type": "support",
+        "price": 8012.9502
+      }
+    ],
+    "weekly": {
+      "trend": "up",
+      "weeks": 51,
+      "last_close": 8377.919921875
+    },
+    "volume_ratio": 0.35
+  },
+  "fundamental": null,
+  "headline": "Trend up, RSI 59",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Tages- und Wochentrend sind beide 'side' und der Kurs (8372) steckt neutral zwischen Support 8253 und Resistance 8508 knapp unter der SMA20 (8379) ohne belastbare Kante. Das Momentum ist schwach-bearisch (RSI 34, MACD 10.2 unter Signal 20.7, Histogramm -10.5) bei risk-off-Makro, doch das nahezu ueberverkaufte RSI macht einen Short unattraktiv. Da die Index-Klasse im Track Record mit avg_R -0.51 klar negativ laeuft, kein neuer Einstieg.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

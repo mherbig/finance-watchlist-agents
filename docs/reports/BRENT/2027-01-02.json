@@ -1,0 +1,67 @@
+{
+  "symbol": "BRENT",
+  "display": "BRENT",
+  "asset_class": "energy",
+  "track": "technical",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T02:47:26.093151+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 90.26,
+    "change_pct": 3.7114,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 90.33000183105469,
+    "change_pct": 3.7917994921801994,
+    "sma20": 89.3255,
+    "sma50": 95.7902,
+    "sma200": 96.0505,
+    "rsi14": 50.27,
+    "macd": {
+      "macd": -1.3232,
+      "signal": -1.7666,
+      "hist": 0.4434
+    },
+    "atr14": 3.1086,
+    "high_52w": 118.3499984741211,
+    "low_52w": 59.959999084472656,
+    "pct_from_high": -23.68,
+    "pct_from_low": 50.65,
+    "trend": "side",
+    "bias": "neutral",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 93.9
+      },
+      {
+        "type": "support",
+        "price": 83.17
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 52,
+      "last_close": 90.33000183105469
+    },
+    "volume_ratio": 1.16
+  },
+  "fundamental": null,
+  "headline": "Trend side, RSI 50",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "RSI14 von 82,6 ist extrem ueberkauft und der Kurs 96,78 steht weit ueber allen SMAs (20/50/200 bei 82/89/80) direkt unter dem Widerstand 100,69 - ein frischer Long bietet ein miserables Chance-Risiko. Ein Short liefe gegen das noch bullische MACD-Momentum (Histogramm +2,85) und einen nur seitwaerts laufenden Tages- und Wochentrend bei neutralem Bias, zumal der heutige -3,88%-Tag nur von unterdurchschnittlichem Volumen (0,63) begleitet ist. Ohne Makro-Rueckenwind fuer Energie ist FLAT die disziplinierte Wahl.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}

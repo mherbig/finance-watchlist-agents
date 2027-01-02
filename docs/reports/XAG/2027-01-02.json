@@ -1,0 +1,67 @@
+{
+  "symbol": "XAG/USD",
+  "display": "XAG",
+  "asset_class": "metal",
+  "track": "technical",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T02:47:26.093151+00:00",
+  "available": true,
+  "snapshot": {
+    "price": 42.54,
+    "change_pct": 5.6265,
+    "currency": "USD"
+  },
+  "technical": {
+    "last_close": 42.44200134277344,
+    "change_pct": 5.383133475480713,
+    "sma20": 42.9067,
+    "sma50": 46.3939,
+    "sma200": 62.1135,
+    "rsi14": 45.13,
+    "macd": {
+      "macd": -1.4425,
+      "signal": -1.6534,
+      "hist": 0.2109
+    },
+    "atr14": 1.2998,
+    "high_52w": 115.08000183105469,
+    "low_52w": 40.051998138427734,
+    "pct_from_high": -63.12,
+    "pct_from_low": 5.97,
+    "trend": "down",
+    "bias": "bearish",
+    "levels": [
+      {
+        "type": "resistance",
+        "price": 45.926
+      },
+      {
+        "type": "support",
+        "price": 40.274
+      }
+    ],
+    "weekly": {
+      "trend": "down",
+      "weeks": 52,
+      "last_close": 42.44200134277344
+    },
+    "volume_ratio": 1.69
+  },
+  "fundamental": null,
+  "headline": "Trend down, RSI 45",
+  "flags": [],
+  "signal": {
+    "generated_at": "2026-07-26T21:30:35.129063+00:00",
+    "model": "claude-opus-4-8",
+    "direction": "FLAT",
+    "conviction": 2,
+    "entry_type": "market",
+    "horizon_days": 14,
+    "rationale": "Uebergeordnet bleibt das Bild bearisch: Kurs 58,9 unter SMA50/200, Wochentrend down und schwaches Metall-Makro (XAU Trend und Wochentrend down) bei breitem Risk-off. Dem steht ein frischer Bounce (+1,9% auf hohem Volumen, Ratio 13,69, steigendes MACD-Histogramm) entgegen, doch der Kurs steckt mittig in der Range zwischen Support 55,90 und Widerstand 61,92, RSI neutral bei 42,5 und Trend seitwaerts. Dieser Widerspruch plus negativer Track Record (metal avg_R -0,13, Konviktion-3 avg_R -0,17) rechtfertigt keine neue Position -> FLAT.",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit": null,
+    "take_profit_2": null,
+    "rr": null
+  }
+}
